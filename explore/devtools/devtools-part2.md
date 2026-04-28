@@ -1,0 +1,2 @@
+1. The bug was that num1 and num2 are set as strings, given by the quotation marks so the arithmetic operation cannot be done properly.
+2. I would fix it by making the function ensure that they were both numbers or even convert them to a number if need be.
